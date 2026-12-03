@@ -1,3 +1,4 @@
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Focus695&theme=0)](https://git-wrapped.com/profiles/Focus695)
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1400&color=58A6FF&center=true&vCenter=true&width=640&lines=Cooking+the+Spatial+Web+%F0%9F%8D%B3;Founder+of+RealityLink" alt="Typing SVG" />
